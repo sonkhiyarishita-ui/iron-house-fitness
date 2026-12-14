@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iron House Fitness</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101010;
+    color: white;
+}
+
+/* NAVBAR */
+header {
+    background: #080808;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #ff3939;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #ff3939;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ff3939;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #ddd;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff3939;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background: white;
+    color: #ff3939;
+}
+
+/* COMMON SECTION */
+section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.section-title span {
+    color: #ff3939;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 45px;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    text-align: left;
+}
+
+.about img {
+    width: 50%;
+    border-radius: 10px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #bbb;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* PROGRAMS */
+.programs {
+    background: #181818;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #242424;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 20px 10px 10px;
+    color: #ff3939;
+}
+
+.card p {
+    color: #bbb;
+    padding: 0 20px 25px;
+    line-height: 1.6;
+}
+
+/* MEMBERSHIP */
+.plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.plan {
+    background: #222;
+    padding: 35px 20px;
+    border: 1px solid #444;
+    border-radius: 10px;
+}
+
+.plan h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.price {
+    color: #ff3939;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.plan p {
+    color: #bbb;
+    margin: 15px 0;
+}
+
+/* CONTACT */
+.contact {
+    background: #181818;
+}
+
+.contact p {
+    color: #bbb;
+    margin: 15px;
+    font-size: 17px;
+}
+
+/* FOOTER */
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .cards, .plans {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">IRON HOUSE</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#membership">Membership</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>BUILD YOUR <span>STRENGTH</span></h1>
+        <p>
+            Transform your body, strengthen your mind
+            and become the strongest version of yourself.
+            Your fitness journey starts here.
+        </p>
+        <a href="#membership" class="btn">JOIN OUR GYM</a>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80">
+
+        <div class="about-text">
+            <h2>ABOUT <span style="color:#ff3939">IRON HOUSE</span></h2>
+            <p>
+                Welcome to Iron House Fitness, where dedication
+                meets determination. We provide a motivating
+                environment, modern equipment and professional
+                guidance to help you achieve your fitness goals.
+            </p>
+            <p>
+                Whether you are a beginner or an experienced
+                athlete, we are here to help you grow stronger.
+            </p>
+            <a href="#programs" class="btn">EXPLORE MORE</a>
+        </div>
+    </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="programs" id="programs">
+    <h2 class="section-title">OUR <span>PROGRAMS</span></h2>
+    <p class="subtitle">Choose your path to a healthier lifestyle.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=80">
+            <h3>Strength Training</h3>
+            <p>Build muscle, increase strength and improve your performance.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=700&q=80">
+            <h3>Cardio Training</h3>
+            <p>Improve your stamina, heart health and overall fitness.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=80">
+            <h3>Personal Training</h3>
+            <p>Get personalized fitness guidance and workout plans.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- MEMBERSHIP -->
+<section id="membership">
+    <h2 class="section-title">MEMBERSHIP <span>PLANS</span></h2>
+    <p class="subtitle">Invest in yourself and start today.</p>
+
+    <div class="plans">
+
+        <div class="plan">
+            <h3>Basic Plan</h3>
+            <div class="price">₹999</div>
+            <p>Monthly Membership</p>
+            <p>Gym Equipment Access</p>
+            <p>General Workout Guidance</p>
+            <a href="#contact" class="btn">JOIN NOW</a>
+        </div>
+
+        <div class="plan">
+            <h3>Premium Plan</h3>
+            <div class="price">₹1,999</div>
+            <p>Monthly Membership</p>
+            <p>All Gym Equipment</p>
+            <p>Personal Workout Guidance</p>
+            <a href="#contact" class="btn">JOIN NOW</a>
+        </div>
+
+        <div class="plan">
+            <h3>Elite Plan</h3>
+            <div class="price">₹2,999</div>
+            <p>Monthly Membership</p>
+            <p>Personal Trainer</p>
+            <p>Customized Fitness Plan</p>
+            <a href="#contact" class="btn">JOIN NOW</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="section-title">CONTACT <span>US</span></h2>
+    <p>Ready to start your fitness journey?</p>
+    <p>Email: ironhousefitness@gmail.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Location: Jaipur, Rajasthan, India</p>
+    <a href="mailto:ironhousefitness@gmail.com" class="btn">CONTACT US</a>
+</section>
+
+<footer>
+    <p>© 2026 Iron House Fitness. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
